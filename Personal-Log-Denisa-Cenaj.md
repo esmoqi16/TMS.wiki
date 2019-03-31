@@ -19,7 +19,11 @@ About the theme:
 In the third week our leader divide the roles for each member.
 ``I am an Editor and Researcher  for our project.``
 1. I searched about various libraries that we can use to make our work easier.
+
+
 2.I searched about  other pages as management system in the internet,and I shared my ideas that i saw  with other members.
+
+
 3.Also i saw tutorials about different application to design the web.
 
 
