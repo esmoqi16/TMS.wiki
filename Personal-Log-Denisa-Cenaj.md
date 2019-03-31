@@ -16,8 +16,9 @@ About the theme:
  ``In the end we chose to create a web applications for elementary education. We named it: Teaching Management System(TMS).``
 
 ### Week_3
-
-
-
+In the third week our leader divide the roles for each member.
+I am an Editor and Researcher  for our project.
+I searched about various libraries that we can use to make our work easier,also i searched about  other pages as management system in the internet,and I shared my ideas that i saw  with other members.
+Also i saw tutorials about different application to design the web.
 
 
