@@ -1,15 +1,16 @@
 # Week_4
 We divide the first ideas of the design
+
 We divide the work among us for the first draft of "Requirements Specifications".
 
 
-1)I create simple  sketches design for our web application.
+1.I create simple  sketches design for our web application.
 
 
-2)I read more about the Bootstrap web framework.
+2.I read more about the Bootstrap web framework.
 
 
-3)I am searching for what program to use to make a detailed design  
+3.I am searching for what program to use to make a detailed design  
 
 
 
