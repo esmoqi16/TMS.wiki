@@ -1,4 +1,7 @@
-### Week_3
+# Week_4
+
+
+## Week_3
 In the third week our leader divide the roles for each member.
 ``I am an Editor and Researcher  for our project.``
 1. I searched about various libraries that we can use to make our work easier.
@@ -8,7 +11,8 @@ In the third week our leader divide the roles for each member.
 
 
 3. Also i saw tutorials about different application to design the web.
-## Week_2
+
+### Week_2
 In the second week we had a meeting with the 5  members of the project, at our school canteen.
 We exchanged our numbers, and a group in WhatsApp was created.
 We discussed about the theme of the project and requirements, also we talked about everyone's skills.
@@ -26,7 +30,7 @@ About the theme:
 
 
 
-# WEEK_1
+#### WEEK_1
 
 In the first week we had a discussion about the project and the members.
 
