@@ -1,7 +1,13 @@
-# WEEK_1
+### Week_3
+In the third week our leader divide the roles for each member.
+``I am an Editor and Researcher  for our project.``
+1. I searched about various libraries that we can use to make our work easier.
 
-In the first week we had a discussion about the project and the members.
 
+2. I searched about  other pages as management system in the internet,and I shared my ideas that i saw  with other members.
+
+
+3. Also i saw tutorials about different application to design the web.
 ## Week_2
 In the second week we had a meeting with the 5  members of the project, at our school canteen.
 We exchanged our numbers, and a group in WhatsApp was created.
@@ -15,15 +21,12 @@ About the theme:
 
  ``In the end we chose to create a web applications for elementary education. We named it: Teaching Management System(TMS).``
 
-### Week_3
-In the third week our leader divide the roles for each member.
-``I am an Editor and Researcher  for our project.``
-1. I searched about various libraries that we can use to make our work easier.
 
 
-2. I searched about  other pages as management system in the internet,and I shared my ideas that i saw  with other members.
 
 
-3. Also i saw tutorials about different application to design the web.
 
+# WEEK_1
+
+In the first week we had a discussion about the project and the members.
 
