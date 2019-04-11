@@ -1,9 +1,11 @@
 # Week 4
 In the forth week we divide the first ideas of the design
-We divide the work among us for the first draft of "Requirements Specifications".
+In this week i made a logo for our project 
+And i did some researches about the laws that we need to be careful  not to brake 
 
 # Week 3
 In the third week our leader divided the roles for each member.
+In this week i did some searches about various libraries that we can use 
 
 # Week 2
 In the second week we decided that the project will be (Teaching Management System).
