@@ -1,5 +1,8 @@
 # Week 3
-
+In week 3 along with some other members of the group I worked on the sketches of the whole web application.By myself I started working on a rough plan of the database/creating a logical structure to organize and set the relations between our data.
 # Week 2
 
+In week 2 we as a group decided to do a eis/lms kind of combination.We had to choose the proper frameworks to work with.I suggested we use Laravel since it is a free open-source PHP web framework and Bootstrap can be integrated with it.
+Another idea was also Symfony but it seemed like Laravel's functionalities suited best to our own web development project.Apart from that I also created a github account for myself and started with the wiki.
 # Week 1
+
