@@ -1,9 +1,11 @@
 # Week 7
 
 This week I worked on the second draft of Requirements Specification document focusing on:
-* User Characteristics * Assumptions * Use Cases.
+* User Characteristics 
+* Assumptions 
+* Use Cases.
 # Week 6
- # Midterms week
+**Midterms week**
 # Week 5
 
 # Week 4
