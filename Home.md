@@ -1,4 +1,4 @@
-#Week 4
+# Week 4
 This week was mostly used creating the Requirement Specifications. It was used as a chance to go down to more details about the project
 * Edit Dollani, Denisaj Cenaj, Enriko Smoqi helped with different parts of the Requirement Specifications.
 * Murat Doka looked at the law aspect of our project.
