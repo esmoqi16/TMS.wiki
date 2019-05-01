@@ -1,7 +1,7 @@
 # Week_7
 I worked on the second draft of Requirements Specification:
-*User Characteristics
-*Scenarios
+* User Characteristics
+* Scenarios
 
 # Week_6
 * I design the first page and the login with ***MoskFlow.com8***
