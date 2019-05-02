@@ -1,3 +1,9 @@
+# Week 6
+Because it was after midterm week no task were assigned to the members so everyone did whatever the wanted or could do. (Like learn Laravel/Bootstrap, do nothing, etc) 
+
+# Week 5
+Midterm week nothing was done during this week
+
 # Week 4
 This week was mostly used creating the Requirement Specifications. It was used as a chance to go down to more details about the project
 * Edit Dollani, Denisaj Cenaj, Enriko Smoqi helped with different parts of the Requirement Specifications.
