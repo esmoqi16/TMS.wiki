@@ -4,7 +4,7 @@ I worked on the second draft of Requirements Specification:
 * Scenarios
 
 # Week_6
-* I design the first page and the login with ***MoskFlow.com8***
+* I designed the first page and the login with ***MoskFlow.com8***
 * I saw some tutorials
 
 # Week_5
