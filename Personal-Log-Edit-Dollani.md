@@ -5,9 +5,9 @@ This week I worked on the second draft of Requirements Specification document fo
 * Assumptions 
 * Use Cases.
 # Week 6
-**Midterms week**
-# Week 5
 
+# Week 5
+**Midterms week**
 # Week 4
 
 This week I only worked party on requirement specification document,mostly on the purpose of the project,in scope,out scope, intended audience and different users.
