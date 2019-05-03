@@ -5,7 +5,7 @@ This week I worked on the second draft of Requirements Specification document fo
 * Assumptions 
 * Use Cases.
 # Week 6
-
+I spend the week getting used to Laravel
 # Week 5
 **Midterms week**
 # Week 4
