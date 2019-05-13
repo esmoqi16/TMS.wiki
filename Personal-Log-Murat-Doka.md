@@ -1,8 +1,8 @@
-**#Week 8** 
+# Week 8
 I did the Data Flow Diagram(DFD) and Collaboration Diagram for
 Our project 
 
-#Week 7 
+# Week 7
 This week I started working with user interface cod 
 
 # Week 6
