@@ -1,12 +1,12 @@
 
 # Week 7 & 8
 During these 2 weeks the members of the groups have all worked mostly on the user requirements, user interface, and all the possible diagrams<br /><br />
-~ Denisa has worked mostly on Scenarios, **Entity Relation **model, Component diagram, **Object diagram**, **User Characteristics** and did a visual update of the user interfaces. <br /><br />
+~ Denisa has worked mostly on Scenarios, **Entity Relation** model, Component diagram, **Object diagram**, **User Characteristics** and did a visual update of the user interfaces. <br /><br />
 ~ Murat has worked on Data Flow diagram, Collaboration diagram, has done some coding and has updated the interface with the functions it should have.<br /><br />
 ~ Edit has worked on **User Characteristics**, Assumptions, Use Cases, Activity Diagram, Sequence Diagram, **Object Diagram**, **Entity Relation**<br /><br />
 ~ I have worked with Class Diagram, State Diagram and have been changing, polishing and clarifying the functions of the users while changing the **_user interface_**.<br /><br />
 NOTE: The 2 weeks have been merged together for the simple fact that it has been the same work during the whole weeks. The meeting reports might not represent the full mission of the weeks because they changed day to day.<br /><br />
-LEGEND: Bold text means that **EDIT **and **DENISA **have worked together on that part<br />
+LEGEND: Bold text means that **EDIT** and **DENISA** have worked together on that part<br />
 The italian-bold text means that _ENRIKO_ and _MURATI_ have worked together on that part
 
 
