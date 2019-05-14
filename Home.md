@@ -1,5 +1,10 @@
 
 # Week 7 & 8
+During these 2 weeks the members of the groups have all worked mostly on the user requirements, user interface, and all the possible diagrams
+~ Denisa has worked mostly on Scenarios, **Entity Relation **model, Component diagram, **Object diagram**, **User Characteristics** and did a visual update of the _user interfaces_. 
+~ Murat has worked on Data Flow diagram, Collaboration diagram, has done some coding and has updated the interface with the functions it should have.
+~ Edit has worked on **User Characteristics**, Assumptions, Use Cases, Activity Diagram, Sequence Diagram, **Object Diagram**, **Entity Relation**
+~ I have worked with Class Diagram, State Diagram and have been changing, polishing and clarifying the functions of the users while changing the user _interface_.
 
 # Week 6
 Because it was after midterm week no task were assigned to the members so everyone did whatever the wanted or could do. (Like learn Laravel/Bootstrap, do nothing, etc) 
