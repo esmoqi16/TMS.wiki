@@ -11,7 +11,7 @@ I worked on the second draft of Requirements Specification especially on this di
 
 
 # Week_6
-* I designed the first page and the login with ***MoskFlow.com8***
+
 * I saw some tutorials
 
 # Week_5
