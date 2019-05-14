@@ -1,5 +1,5 @@
 
-# Week 7 - 8
+# Week 7 & 8
 
 # Week 6
 Because it was after midterm week no task were assigned to the members so everyone did whatever the wanted or could do. (Like learn Laravel/Bootstrap, do nothing, etc) 
