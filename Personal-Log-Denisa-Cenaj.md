@@ -12,7 +12,7 @@ I worked on the second draft of Requirements Specification especially on this di
 
 # Week_6
 
-* I saw some tutorials
+* I saw some tutorials for Bootstrap & javascript
 
 # Week_5
 MIDTERM EXAMS
