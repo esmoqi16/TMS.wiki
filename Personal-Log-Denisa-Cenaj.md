@@ -6,7 +6,7 @@ I worked on the second draft of Requirements Specification especially on this di
 * Component diagram
 * Object Diagram
 * User Characteristics
-* I update the interface again
+* I update the interface  with the changes that Murati & Enriko  told me
 
 
 
