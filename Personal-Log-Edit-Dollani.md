@@ -10,7 +10,7 @@ These 2 week I worked on the second draft of Requirements Specification document
 
 When it comes to team work I've contributed on:
 * Object Diagrams 
-* Entity Relationships
+* Entity Relation Diagrams
 
 # Week 6
 I spend the week getting used to Laravel
