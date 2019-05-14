@@ -6,6 +6,8 @@ These 2 week I worked on the second draft of Requirements Specification document
 * Use Cases
 * Activity Diagram
 * Sequence Diagrams
+***
+
 When it comes to team work I've contributed on:
 * Object Diagrams 
 * Entity Relationships
