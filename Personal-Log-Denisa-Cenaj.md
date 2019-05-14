@@ -1,3 +1,11 @@
+I worked on the second draft of Requirements Specification especially on this diagrams
+
+* Scenarios
+* Entity–relationship model
+* Component diagram
+* Object Diagram
+I update the interface again
+
 # Week_7
 I worked on the second draft of Requirements Specification:
 * User Characteristics
