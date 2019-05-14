@@ -7,7 +7,7 @@ During these 2 weeks the members of the groups have all worked mostly on the use
 ~ I have worked with Class Diagram, State Diagram and have been changing, polishing and clarifying the functions of the users while changing the **_user interface_**.<br /><br />
 NOTE: The 2 weeks have been merged together for the simple fact that it has been the same work during the whole weeks. The meeting reports might not represent the full mission of the weeks because they changed day to day.<br /><br />
 LEGEND: Bold text means that **EDIT** and **DENISA** have worked together on that part<br />
-The italian-bold text means that _ENRIKO_ and _MURATI_ have worked together on that part
+The italian-bold text means that **_ENRIKO_** and **_MURATI_** have worked together on that part
 
 
 # Week 6
