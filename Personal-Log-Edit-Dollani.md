@@ -1,9 +1,15 @@
-# Week 7
+# Week 7 & 8
 
-This week I worked on the second draft of Requirements Specification document focusing on:
+These 2 week I worked on the second draft of Requirements Specification document by myself focused on:
 * User Characteristics 
 * Assumptions 
-* Use Cases.
+* Use Cases
+* Activity Diagram
+* Sequence Diagrams
+When it comes to team work I've contributed on:
+* Object Diagrams 
+* Entity Relationships
+
 # Week 6
 I spend the week getting used to Laravel
 # Week 5
