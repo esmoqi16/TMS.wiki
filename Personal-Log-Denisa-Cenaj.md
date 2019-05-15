@@ -1,7 +1,7 @@
 # Week_7and_8
 I worked on the second draft of Requirements Specification especially on this diagrams
 
-* With Enriko we finished all the Scenarios 
+* Scenarios 
 * Entity–relationship model
 * Component diagram
 * Object Diagram
