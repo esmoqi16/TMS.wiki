@@ -1,8 +1,8 @@
 
 # Week_9
-I am working with the front end of our project.
+* I am working with the front end of our project.
 I finished the main pages.
-When all the pages required will be finished i will modify the diagrams.
+* When all the pages required will be finished i will modify the diagrams.
 
 
 
