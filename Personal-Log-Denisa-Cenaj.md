@@ -1,8 +1,21 @@
+# Week_12
+I remodify the ER diagram,and I check again scenarios.
+I will work in other diagrams next week.
+
+
+# Week_11
+I finished the front pages which was given to me.
+
+# Week_10
+*I continue working for  the front end of  main pages,index,login,dashboard,my_profile,the attendance ( both student and teacher sides).
+
+
 
 # Week_9
 * I am working with the front end of our project.
-I finished the main pages.
+I working for the front of the main page.
 * When all the pages required will be finished i will modify the diagrams.
+
 
 
 
