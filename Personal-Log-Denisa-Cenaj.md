@@ -1,6 +1,6 @@
 # Week_12
 * I remodify the ER diagram,and I check again scenarios.
-* I will work in other diagrams next week.
+* I will work in other diagrams next week,and remodify the third draft
 
 
 # Week_11
