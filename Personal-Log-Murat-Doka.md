@@ -1,5 +1,5 @@
 # Week 10
- I fixed some bugs 
+ I fixed some bugs
 # Week 9
  I did some work on user interfaces 
 # Week 8
