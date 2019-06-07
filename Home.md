@@ -1,10 +1,10 @@
 # Remaining Weeks
-Since these are the last few weeks and not much is left to be done (meaning that most members were working on the same thing for some weeks) everything will be summed here with what excaty each did what.
+Since these are the last few weeks and not much is left to be done (meaning that most members were working on the same thing for some weeks) everything will be summed here with what exactly each did what.
 
-Enriko Smoqi:
-Edit Dollani: 
-Denisa Cenaj:
-Murat Doka:
+Enriko Smoqi: Working on backend, fill papers, polish/fix own submission   
+Edit Dollani: Working on backend, fill papers, polish/fix own submission, work on diagrams  
+Denisa Cenaj: Working on frontend, fill papers, polish/fix own submission, work on diagrams  
+Murat Doka: Working on frontend, fill papers, polish/fix own submission  
 
 # Week 7 & 8
 During these 2 weeks the members of the groups have all worked mostly on the user requirements, user interface, and all the possible diagrams<br /><br />
