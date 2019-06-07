@@ -1,3 +1,7 @@
+# Week 10
+ I fixed some bugs 
+# Week 9
+ I did some work on user interfaces 
 # Week 8
 I did the Data Flow Diagram(DFD) and Collaboration Diagram for
 Our project 
