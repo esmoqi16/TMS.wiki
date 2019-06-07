@@ -1,3 +1,12 @@
+# Week 13
+Back End Coding.
+# Week 11 & 12
+
+Back End coding & Going through the Sequence Diagrams again and some other diagrams.
+# Week 9 & 10
+
+Fixing Use Cases,Creating a less detailed one and separate ones.
+Fixing Activity Diagrams.
 # Week 7 & 8
 
 These 2 week I worked on the second draft of Requirements Specification document by myself focused on:
